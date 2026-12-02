@@ -24,6 +24,7 @@ A desktop daily task management application built with **Python**, **Flet**, and
 ├── database.py   # SQLite schema initialization, CRUD operations, and CSV export
 ├── main.py       # Flet user interface and event handlers
 └── README.md     # Project documentation
+```
 
 Tiếng Việt
 
@@ -50,3 +51,4 @@ Tiếng Việt
 ├── database.py   # Khởi tạo bảng SQLite và xử lý các thao tác CRUD + xuất CSV
 ├── main.py       # Giao diện Flet và luồng tương tác người dùng
 └── README.md     # Tài liệu mô tả dự án
+```
